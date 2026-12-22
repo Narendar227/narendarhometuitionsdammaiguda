@@ -67,7 +67,7 @@
   --secondary-foreground: oklch(0.33 0.11 261);
   --muted: oklch(0.97 0.01 250);
   --muted-foreground: oklch(0.5 0.03 258);
-  --accent: oklch(0.78 0.14 78);
+  --accent: oklch(0.72 0.17 58);
   --accent-foreground: oklch(0.28 0.09 261);
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.9 0.02 255);
@@ -75,7 +75,7 @@
   --ring: oklch(0.33 0.11 261);
   --brand: oklch(0.33 0.11 261);
   --brand-foreground: oklch(0.99 0.01 260);
-  --gold: oklch(0.78 0.14 78);
+  --gold: oklch(0.72 0.17 58);
   --gold-foreground: oklch(0.28 0.09 261);
   --chart-1: oklch(0.33 0.11 261);
   --chart-2: oklch(0.78 0.14 78);

@@ -1,5 +1,5 @@
-import { PHONE_TEL, WHATSAPP } from '@/lib/site'
-import { MessageCircle, Phone } from 'lucide-react'
+import { WHATSAPP } from '@/lib/site'
+import { WhatsAppMark } from '@/components/site/whatsapp-mark'
 
 export function FloatingActions() {
   return (
@@ -9,17 +9,11 @@ export function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with us on WhatsApp"
-        className="flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/20 transition-transform hover:scale-110"
+        className="flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/20 transition-transform hover:scale-110 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40"
       >
-        <MessageCircle className="size-6" />
+        <WhatsAppMark />
       </a>
-      <a
-        href={PHONE_TEL}
-        aria-label="Call us now"
-        className="flex size-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:scale-110"
-      >
-        <Phone className="size-6" />
-      </a>
+
     </div>
   )
 }

@@ -16,6 +16,8 @@ const fraunces = Fraunces({
 })
 
 const siteUrl = 'https://narendarhometuitions.com'
+const logoUrl =
+  'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Narendar%20Home%20Tuitions%20DhammaigudaLogo-SscwXZzartOcEivGqJ6uyTXe6YZpMx.png'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -53,10 +55,10 @@ export const metadata: Metadata = {
       'Expert, certified home tutors for all classes, subjects and boards in Dammaiguda, Hyderabad areas. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
     images: [
       {
-        url: '/images/narendar-logo.png',
-        width: 1200,
-        height: 1200,
-        alt: 'Narendar Home Tuitions logo',
+        url: logoUrl,
+        width: 1536,
+        height: 1024,
+        alt: 'Narendar Home Tuitions Dammaiguda logo',
       },
     ],
   },
@@ -65,7 +67,7 @@ export const metadata: Metadata = {
     title: 'Narendar Home Tuitions Dammaiguda | Home Tutors in Dammaiguda Hyderabad',
     description:
       'Expert home tutors for all classes, subjects and boards in Dammaiguda, Hyderabad areas.',
-    images: ['/images/narendar-logo.png'],
+    images: [logoUrl],
   },
   robots: {
     index: true,
@@ -86,9 +88,9 @@ const jsonLd = {
   '@type': 'LocalBusiness',
   '@id': `${siteUrl}#business`,
   name: 'Narendar Home Tuitions',
-  image: `${siteUrl}/images/narendar-logo.png`,
+  image: logoUrl,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in Dammaiguda, Hyderabad, including nearby west Hyderabad localities.',

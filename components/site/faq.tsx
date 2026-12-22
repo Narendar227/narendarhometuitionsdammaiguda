@@ -14,7 +14,7 @@ const FAQS = [
   { q: 'Can I enquire about tutors near Kavuri Hills or HITEC City?', a: 'Yes. Tell us the exact locality, class and subject when you enquire so we can check the most relevant tutor options around Kavuri Hills or HITEC City.' },
   { q: 'How does the tutor-matching process work?', a: 'We first understand the student’s learning goals, subjects, board, schedule and locality. We then use that information to discuss an appropriate tutor profile before classes begin.' },
   { q: 'Is tuition available in nearby Dammaiguda localities?', a: 'We receive enquiries from Dammaiguda, Kothaguda, Khanamet, Guttala Begumpet, Borabanda, Jubilee Hills and other nearby areas. Please contact us to confirm current coverage.' },
-  { q: 'How do I contact Narendar Home Tuitions Dammaiguda?', a: 'Call or WhatsApp the number shown on this website, or use the parent enquiry form. Include a preferred callback time and the student’s tuition requirement so we can respond clearly.' },
+  { q: 'How do I contact Narendar Home Tuitions Dammaiguda?', a: 'Send us a WhatsApp message using the number shown on this website, or use the parent enquiry form. Include the student’s tuition requirement so we can respond clearly.' },
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {
